@@ -1,9 +1,8 @@
 import React from 'react';
 import { CategoryId, Lang } from '../types';
-import { PageBanner } from '../components/PageBanner';
 import { MENU_CATEGORIES, MENU_DISHES } from '../data/menu';
 import { UI_COPY } from '../data/translations';
-import { RESTAURANT_INFO } from '../data/restaurant';
+import { PageBanner } from '../components/PageBanner';
 
 interface MenuPageProps {
   lang: Lang;
@@ -29,22 +28,11 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         subtitle={t.menuPage.subtitle}
       />
 
-      {/* Centered Emblem + Pill Category Filters */}
-      <section className="py-12 lg:py-16">
+      {/* Compact Pill Category Filters + Immediate Dish Grid */}
+      <section className="py-6 lg:py-8">
         <div className="site-container">
-          <div className="flex flex-col items-center text-center mb-10">
-            <img
-              src="/images/logo-sirene.jpg"
-              alt="Sirène de l'Atlas Logo"
-              className="w-24 h-24 rounded-full object-cover border-2 border-brand-red mb-3"
-            />
-            <h2 className="font-heading text-[24px] text-brand-text">
-              {lang === 'ar' ? RESTAURANT_INFO.nameAr : RESTAURANT_INFO.name}
-            </h2>
-            <p className="text-[13px] text-brand-muted mt-1">{t.menuPage.note}</p>
-
-            {/* Category Pills */}
-            <div className="flex flex-wrap justify-center gap-2.5 mt-7" role="tablist">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-6">
+            <div className="flex flex-wrap gap-2" role="tablist">
               {MENU_CATEGORIES.map((cat) => {
                 const active = selectedCategory === cat.id;
                 return (
@@ -54,7 +42,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                     role="tab"
                     aria-selected={active}
                     onClick={() => onSelectCategory(cat.id)}
-                    className={`px-4 py-2 rounded-full text-[13px] font-medium transition-colors duration-150 ${
+                    className={`px-4 py-1.5 rounded-full text-[13px] font-medium transition-colors duration-150 ${
                       active
                         ? 'bg-brand-red text-white border border-brand-red'
                         : 'bg-white text-brand-text border border-brand-border hover:border-brand-red hover:text-brand-red'
@@ -65,39 +53,40 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                 );
               })}
             </div>
+            <p className="text-[12px] text-brand-muted shrink-0">{t.menuPage.note}</p>
           </div>
 
           {/* Responsive Horizontal Dish Rows */}
-          <div className="space-y-12">
+          <div className="space-y-10">
             {activeGroups.map((group) => {
               const dishes = MENU_DISHES.filter((d) => d.category === group.id);
               return (
                 <div key={group.id}>
-                  <h3 className="font-heading text-[26px] lg:text-[30px] text-brand-red border-b border-brand-border pb-2.5 mb-6">
+                  <h2 className="font-heading text-[24px] lg:text-[28px] text-brand-red border-b border-brand-border pb-2 mb-5">
                     {group.label[lang]}
-                  </h3>
+                  </h2>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {dishes.map((dish) => (
                       <article
                         key={dish.id}
-                        className="flex items-start gap-4 p-3.5 rounded-[8px] border border-brand-border bg-white"
+                        className="flex items-start gap-4 p-3 rounded-[8px] border border-brand-border bg-white"
                       >
                         <img
                           src={dish.image}
                           alt={dish.name[lang]}
-                          className="w-[120px] h-[90px] lg:w-[144px] lg:h-[104px] object-cover rounded-[6px] shrink-0"
+                          className="w-[136px] h-[108px] lg:w-[172px] lg:h-[128px] object-cover rounded-[6px] shrink-0"
                         />
                         <div className="flex-1 min-w-0">
                           <div className="flex items-baseline justify-between gap-2">
-                            <h4 className="font-heading text-[20px] lg:text-[23px] text-brand-text leading-tight">
+                            <h3 className="font-heading text-[19px] lg:text-[22px] text-brand-text leading-tight">
                               {dish.name[lang]}
-                            </h4>
-                            <span className="font-heading text-[17px] text-brand-red shrink-0">
+                            </h3>
+                            <span className="font-heading text-[16px] text-brand-red shrink-0">
                               {dish.price}
                             </span>
                           </div>
-                          <p className="text-[13px] text-brand-muted leading-[1.6] mt-1.5">
+                          <p className="text-[13px] text-brand-muted leading-[1.55] mt-1">
                             {dish.description[lang]}
                           </p>
                         </div>
