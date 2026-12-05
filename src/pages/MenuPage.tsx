@@ -28,7 +28,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         subtitle={t.menuPage.subtitle}
       />
 
-      {/* Compact Pill Category Filters + Immediate Dish Grid */}
+      {/* Compact Pill Category Filters + Dish Cards */}
       <section className="py-6 lg:py-8">
         <div className="site-container">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-6">
@@ -56,7 +56,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             <p className="text-[12px] text-brand-muted shrink-0">{t.menuPage.note}</p>
           </div>
 
-          {/* Responsive Horizontal Dish Rows */}
+          {/* Dish Cards matching Sélection du Chef image size (h-[220px]) */}
           <div className="space-y-10">
             {activeGroups.map((group) => {
               const dishes = MENU_DISHES.filter((d) => d.category === group.id);
@@ -66,27 +66,29 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                     {group.label[lang]}
                   </h2>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
                     {dishes.map((dish) => (
                       <article
                         key={dish.id}
-                        className="flex items-start gap-4 p-3 rounded-[8px] border border-brand-border bg-white"
+                        className="lift-card rounded-[8px] border border-brand-border bg-white overflow-hidden flex flex-col"
                       >
-                        <img
-                          src={dish.image}
-                          alt={dish.name[lang]}
-                          className="w-[136px] h-[108px] lg:w-[172px] lg:h-[128px] object-cover rounded-[6px] shrink-0"
-                        />
-                        <div className="flex-1 min-w-0">
+                        <div className="h-[220px] w-full overflow-hidden bg-brand-subtle">
+                          <img
+                            src={dish.image}
+                            alt={dish.name[lang]}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                        <div className="p-4 flex-1 flex flex-col">
                           <div className="flex items-baseline justify-between gap-2">
-                            <h3 className="font-heading text-[19px] lg:text-[22px] text-brand-text leading-tight">
+                            <h3 className="font-heading text-[20px] lg:text-[22px] text-brand-text leading-tight">
                               {dish.name[lang]}
                             </h3>
                             <span className="font-heading text-[16px] text-brand-red shrink-0">
                               {dish.price}
                             </span>
                           </div>
-                          <p className="text-[13px] text-brand-muted leading-[1.55] mt-1">
+                          <p className="text-[13px] text-brand-muted leading-[1.6] mt-1.5">
                             {dish.description[lang]}
                           </p>
                         </div>
