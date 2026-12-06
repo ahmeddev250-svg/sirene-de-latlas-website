@@ -185,7 +185,7 @@ export const UI_COPY: Record<
       eyebrow: 'Agdal · Rabat',
       title: 'LA CARTE DU JOUR',
       subtitle: 'Poissons sauvages de vitrine, m’kilat chaudes, paellas safranées et douceurs maison.',
-      note: 'Prix indicatifs en Dirhams (DH) — sujets à l’arrivage frais du jour.',
+      note: 'Carte officielle · Prix en Dirhams (DH) — selon arrivage frais du jour.',
     },
     storyPage: {
       eyebrow: 'Notre Maison',
@@ -469,7 +469,7 @@ export const UI_COPY: Record<
       eyebrow: 'Agdal · Rabat',
       title: 'OUR MENU',
       subtitle: "Fresh counter fish, sizzling m'kilat, saffron paellas, and homemade desserts.",
-      note: 'Prices in Moroccan Dirhams (DH) — subject to daily fresh catch availability.',
+      note: 'Official Menu · Prices in Moroccan Dirhams (DH) — subject to daily fresh catch.',
     },
     storyPage: {
       eyebrow: 'Our Story',
