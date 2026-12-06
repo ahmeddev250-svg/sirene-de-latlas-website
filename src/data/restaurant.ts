@@ -196,22 +196,17 @@ export const REEL_VIDEOS = [
   },
   {
     video: '/videos/reel-3.mp4',
-    poster: '/images/hero-paella.jpg',
-    caption: { fr: "Dégustation Sirène de l'Atlas", ar: 'تجربة حورية الأطلس', en: "Sirène de l'Atlas Tasting" },
-  },
-  {
-    video: '/videos/reel-1.mp4',
-    poster: '/images/calamari-2.jpg',
+    poster: '/images/menu/paella-royale.jpg',
     caption: { fr: 'Cuisine Fait Maison', ar: 'تحضير منزلي 100%', en: 'Homemade Kitchen' },
   },
   {
-    video: '/videos/reel-2.mp4',
-    poster: '/images/pave-saumon.jpg',
+    video: '/videos/reel-4.mp4',
+    poster: '/images/menu/seafood-plateau.jpg',
     caption: { fr: 'Poissons & Fruits de Mer', ar: 'أسماك وفواكه البحر', en: 'Fish & Seafood' },
   },
   {
-    video: '/videos/reel-3.mp4',
-    poster: '/images/cocktail-sunset.jpg',
+    video: '/videos/reel-5.mp4',
+    poster: '/images/interior-dining.jpg',
     caption: { fr: 'Ambiance Avenue Atlas', ar: 'أجواء شارع الأطلس', en: 'Avenue Atlas Vibes' },
   },
 ];

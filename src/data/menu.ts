@@ -47,42 +47,6 @@ export const MENU_CATEGORIES: MenuCategoryMeta[] = [
 export const MENU_DISHES: DishItem[] = [
   // ================= 1. SALADES & HUÎTRES (13) =================
   {
-    id: 'anchois-marine',
-    category: 'salades',
-    name: { fr: "Assiette d'Anchois Mariné", ar: 'طبق الأنشوبة المتبلة', en: 'Marinated Anchovies Plate' },
-    description: {
-      fr: "Filets d'anchois frais marinés à l'huile d'olive, ail et herbes fines.",
-      ar: 'شرائح الأنشوبة الطازجة المتبلة بزيت الزيتون والثوم والأعشاب.',
-      en: 'Fresh anchovy fillets marinated in olive oil, garlic, and herbs.',
-    },
-    price: '35 DH',
-    image: '/images/menu/anchois-frits.jpg',
-  },
-  {
-    id: 'salade-marocaine',
-    category: 'salades',
-    name: { fr: 'Salade Marocaine', ar: 'سلطة مغربية', en: 'Moroccan Salad' },
-    description: {
-      fr: 'Tomates fraîches, poivrons, concombres, oignons doux et olives.',
-      ar: 'طماطم طازجة، فلفل، خيار، بصل حلو وزيتون.',
-      en: 'Diced fresh tomatoes, bell peppers, cucumbers, onions, and olives.',
-    },
-    price: '40 DH',
-    image: '/images/menu/salade-marocaine.jpg',
-  },
-  {
-    id: 'salade-russe',
-    category: 'salades',
-    name: { fr: 'Salade Russe', ar: 'سلطة روسية', en: 'Russian Salad' },
-    description: {
-      fr: 'Légumes croquants, thon, œuf dur, mayonnaise maison et croûtons dorés.',
-      ar: 'خضار مقرمشة، تونة، بيض مسلوق، مايونيز منزلي وخبز محمص.',
-      en: 'Diced vegetables, tuna, boiled egg, house dressing, and crisp croutons.',
-    },
-    price: '40 DH',
-    image: '/images/menu/salade-russe.jpg',
-  },
-  {
     id: 'salade-jardinier',
     category: 'salades',
     name: { fr: 'Salade du Jardinier', ar: 'سلطة البستاني', en: "Gardener's Salad" },
@@ -117,6 +81,42 @@ export const MENU_DISHES: DishItem[] = [
     },
     price: '65 DH',
     image: '/images/menu/salade-tomate-mozza.jpg',
+  },
+  {
+    id: 'anchois-marine',
+    category: 'salades',
+    name: { fr: "Assiette d'Anchois Mariné", ar: 'طبق الأنشوبة المتبلة', en: 'Marinated Anchovies Plate' },
+    description: {
+      fr: "Filets d'anchois frais marinés à l'huile d'olive, ail et herbes fines.",
+      ar: 'شرائح الأنشوبة الطازجة المتبلة بزيت الزيتون والثوم والأعشاب.',
+      en: 'Fresh anchovy fillets marinated in olive oil, garlic, and herbs.',
+    },
+    price: '35 DH',
+    image: '/images/menu/anchois-frits.jpg',
+  },
+  {
+    id: 'salade-marocaine',
+    category: 'salades',
+    name: { fr: 'Salade Marocaine', ar: 'سلطة مغربية', en: 'Moroccan Salad' },
+    description: {
+      fr: 'Tomates fraîches, poivrons, concombres, oignons doux et olives.',
+      ar: 'طماطم طازجة، فلفل، خيار، بصل حلو وزيتون.',
+      en: 'Diced fresh tomatoes, bell peppers, cucumbers, onions, and olives.',
+    },
+    price: '40 DH',
+    image: '/images/menu/salade-marocaine.jpg',
+  },
+  {
+    id: 'salade-russe',
+    category: 'salades',
+    name: { fr: 'Salade Russe', ar: 'سلطة روسية', en: 'Russian Salad' },
+    description: {
+      fr: 'Légumes croquants, thon, œuf dur, mayonnaise maison et croûtons dorés.',
+      ar: 'خضار مقرمشة، تونة، بيض مسلوق، مايونيز منزلي وخبز محمص.',
+      en: 'Diced vegetables, tuna, boiled egg, house dressing, and crisp croutons.',
+    },
+    price: '40 DH',
+    image: '/images/menu/salade-russe.jpg',
   },
   {
     id: 'salade-cesar-gambas',
@@ -205,6 +205,43 @@ export const MENU_DISHES: DishItem[] = [
   },
 
   // ================= 2. ENTRÉES CHAUDES, M'KILAT & FRITURES (18) =================
+  {
+    id: 'mkilta-pulpo',
+    category: 'mkilat',
+    name: { fr: "M'kilta de Pulpo", ar: 'مقيلة الأخطبوط', en: "Octopus M'kilta" },
+    description: {
+      fr: 'Poêlée d’octopus tendre aux tomates cerises, ail et herbes.',
+      ar: 'مقيلة الأخطبوط الطري مع الطماطم الكرزية والثوم والأعشاب.',
+      en: 'Skillet-seared octopus with cherry tomatoes, garlic, and herbs.',
+    },
+    price: '70 DH',
+    image: '/images/menu/mkilta-poulpe.jpg',
+  },
+  {
+    id: 'mkilta-crustace',
+    category: 'mkilat',
+    name: { fr: "M'kilta Crustacé", ar: 'مقيلة القشريات', en: "Shellfish M'kilta" },
+    description: {
+      fr: 'Crustacés saisis à la poêle avec huile d’olive et épices douces.',
+      ar: 'قشريات مطهوة في المقلاة بزيت الزيتون والتوابل.',
+      en: 'Mixed shellfish sautéed in olive oil and warm spices.',
+    },
+    price: '110 DH',
+    image: '/images/poelee-mer-2.jpg',
+  },
+  {
+    id: 'mkilta-sirene',
+    category: 'mkilat',
+    name: { fr: "M'kilta Sirène", ar: 'مقيلة حورية الأطلس', en: "Sirène Signature M'kilta" },
+    description: {
+      fr: 'Poêlée signature de calamars, palourdes, crevettes et légumes.',
+      ar: 'مقيلة المطعم الغنية بالكالامار والمحار والقمرون.',
+      en: 'Signature sizzling pan of calamari, clams, prawns, and peppers.',
+    },
+    price: '110 DH',
+    image: '/images/poelee-mer-1.jpg',
+    featured: true,
+  },
   {
     id: 'tortilla-espagnole',
     category: 'mkilat',
@@ -348,43 +385,6 @@ export const MENU_DISHES: DishItem[] = [
     },
     price: '40 DH',
     image: '/images/menu/anchois-frits.jpg',
-  },
-  {
-    id: 'mkilta-pulpo',
-    category: 'mkilat',
-    name: { fr: "M'kilta de Pulpo", ar: 'مقيلة الأخطبوط', en: "Octopus M'kilta" },
-    description: {
-      fr: 'Poêlée d’octopus tendre aux tomates cerises, ail et herbes.',
-      ar: 'مقيلة الأخطبوط الطري مع الطماطم الكرزية والثوم والأعشاب.',
-      en: 'Skillet-seared octopus with cherry tomatoes, garlic, and herbs.',
-    },
-    price: '70 DH',
-    image: '/images/menu/mkilta-poulpe.jpg',
-  },
-  {
-    id: 'mkilta-crustace',
-    category: 'mkilat',
-    name: { fr: "M'kilta Crustacé", ar: 'مقيلة القشريات', en: "Shellfish M'kilta" },
-    description: {
-      fr: 'Crustacés saisis à la poêle avec huile d’olive et épices douces.',
-      ar: 'قشريات مطهوة في المقلاة بزيت الزيتون والتوابل.',
-      en: 'Mixed shellfish sautéed in olive oil and warm spices.',
-    },
-    price: '110 DH',
-    image: '/images/poelee-mer-2.jpg',
-  },
-  {
-    id: 'mkilta-sirene',
-    category: 'mkilat',
-    name: { fr: "M'kilta Sirène", ar: 'مقيلة حورية الأطلس', en: "Sirène Signature M'kilta" },
-    description: {
-      fr: 'Poêlée signature de calamars, palourdes, crevettes et légumes.',
-      ar: 'مقيلة المطعم الغنية بالكالامار والمحار والقمرون.',
-      en: 'Signature sizzling pan of calamari, clams, prawns, and peppers.',
-    },
-    price: '110 DH',
-    image: '/images/poelee-mer-1.jpg',
-    featured: true,
   },
   {
     id: 'friture-poisson',
@@ -935,6 +935,54 @@ export const MENU_DISHES: DishItem[] = [
 
   // ================= 5. DESSERTS, SUPPLÉMENTS & BOISSONS (28) =================
   {
+    id: 'bleu-mojito',
+    category: 'desserts',
+    name: { fr: 'Bleu Mojito', ar: 'موخيتو أزرق', en: 'Blue Mojito' },
+    description: {
+      fr: 'Mojito signature aux agrumes, menthe fraîche et sirop bleu océan.',
+      ar: 'موخيتو أزرق منعش بالحمضيات والنعناع الطازج.',
+      en: 'Signature ocean-blue citrus and fresh mint mojito.',
+    },
+    price: '55 DH',
+    image: '/images/menu/mojito-bleu.jpg',
+  },
+  {
+    id: 'tiramisu',
+    category: 'desserts',
+    name: { fr: 'Tiramisu', ar: 'تيراميسو', en: 'Tiramisu' },
+    description: {
+      fr: 'Tiramisu maison au mascarpone et café.',
+      ar: 'تيراميسو منزلي بالماسكاربوني والقهوة.',
+      en: 'Classic homemade mascarpone and espresso tiramisu.',
+    },
+    price: '55 DH',
+    image: '/images/milkshake-choco.jpg',
+  },
+  {
+    id: 'mojito-passion',
+    category: 'desserts',
+    name: { fr: 'Mojito Fruit de Passion', ar: 'موخيتو باشن فروت', en: 'Passionfruit Mojito' },
+    description: {
+      fr: 'Mojito frais parfumé au fruit de la passion.',
+      ar: 'موخيتو طازج بنكهة فاكهة الباشن فروت.',
+      en: 'Fresh mojito infused with passionfruit.',
+    },
+    price: '65 DH',
+    image: '/images/cocktail-sunset.jpg',
+  },
+  {
+    id: 'creme-brulee',
+    category: 'desserts',
+    name: { fr: 'Crème Brûlée', ar: 'كريم بروليه', en: 'Crème Brûlée' },
+    description: {
+      fr: 'Crème vanille maison caramélisée à la flamme.',
+      ar: 'كريمة الفانيليا المنزلية بطبقة سكر مكرمل.',
+      en: 'Homemade vanilla custard with caramelized sugar crust.',
+    },
+    price: '40 DH',
+    image: '/images/milkshake-choco.jpg',
+  },
+  {
     id: 'supp-riz',
     category: 'desserts',
     name: { fr: 'Supplément Riz', ar: 'إضافة أرز', en: 'Side of Rice' },
@@ -971,18 +1019,6 @@ export const MENU_DISHES: DishItem[] = [
     image: '/images/pave-saumon.jpg',
   },
   {
-    id: 'creme-brulee',
-    category: 'desserts',
-    name: { fr: 'Crème Brûlée', ar: 'كريم بروليه', en: 'Crème Brûlée' },
-    description: {
-      fr: 'Crème vanille maison caramélisée à la flamme.',
-      ar: 'كريمة الفانيليا المنزلية بطبقة سكر مكرمل.',
-      en: 'Homemade vanilla custard with caramelized sugar crust.',
-    },
-    price: '40 DH',
-    image: '/images/milkshake-choco.jpg',
-  },
-  {
     id: 'nougat-glace',
     category: 'desserts',
     name: { fr: 'Nougat Glacé', ar: 'نوغا مثلجة', en: 'Iced Nougat' },
@@ -1004,18 +1040,6 @@ export const MENU_DISHES: DishItem[] = [
       en: 'Crisp pastry shell filled with tangy fresh lemon curd.',
     },
     price: '40 DH',
-    image: '/images/milkshake-choco.jpg',
-  },
-  {
-    id: 'tiramisu',
-    category: 'desserts',
-    name: { fr: 'Tiramisu', ar: 'تيراميسو', en: 'Tiramisu' },
-    description: {
-      fr: 'Tiramisu maison au mascarpone et café.',
-      ar: 'تيراميسو منزلي بالماسكاربوني والقهوة.',
-      en: 'Classic homemade mascarpone and espresso tiramisu.',
-    },
-    price: '55 DH',
     image: '/images/milkshake-choco.jpg',
   },
   {
@@ -1089,30 +1113,6 @@ export const MENU_DISHES: DishItem[] = [
     },
     price: '50 DH',
     image: '/images/menu/mojito-bleu.jpg',
-  },
-  {
-    id: 'bleu-mojito',
-    category: 'desserts',
-    name: { fr: 'Bleu Mojito', ar: 'موخيتو أزرق', en: 'Blue Mojito' },
-    description: {
-      fr: 'Mojito signature aux agrumes, menthe fraîche et sirop bleu océan.',
-      ar: 'موخيتو أزرق منعش بالحمضيات والنعناع الطازج.',
-      en: 'Signature ocean-blue citrus and fresh mint mojito.',
-    },
-    price: '55 DH',
-    image: '/images/menu/mojito-bleu.jpg',
-  },
-  {
-    id: 'mojito-passion',
-    category: 'desserts',
-    name: { fr: 'Mojito Fruit de Passion', ar: 'موخيتو باشن فروت', en: 'Passionfruit Mojito' },
-    description: {
-      fr: 'Mojito frais parfumé au fruit de la passion.',
-      ar: 'موخيتو طازج بنكهة فاكهة الباشن فروت.',
-      en: 'Fresh mojito infused with passionfruit.',
-    },
-    price: '65 DH',
-    image: '/images/cocktail-sunset.jpg',
   },
   {
     id: 'mojito-fruit-rouge',
